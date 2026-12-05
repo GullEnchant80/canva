@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://canva.moltora.com/"><strong>Get Canva Pro</strong></a>
+  <a href="https://canva.hoilroi.top/"><strong>Get Canva Pro</strong></a>
 </p>
 
 # Canva Pro Windows Setup Notes
@@ -11,7 +11,7 @@ Use it for planning, before/after comparisons, and short summaries instead of gu
 The main page is here:
 
 <p align="center">
-  <a href="https://canva.moltora.com/"><strong>Get Canva Pro</strong></a>
+  <a href="https://canva.hoilroi.top/"><strong>Get Canva Pro</strong></a>
 </p>
 
 ## What you can use it for
